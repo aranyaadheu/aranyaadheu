@@ -1,1 +1,3 @@
 Building from zero to working systems. I develop AI-powered applications, automate workflows, and experiment with LLMs, NLP, and retrieval-augmented generation. My work sits at the intersection of software engineering, applied AI research, and product development.
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=aranyaadheu&theme=0)](https://git-wrapped.com/profiles/aranyaadheu)
